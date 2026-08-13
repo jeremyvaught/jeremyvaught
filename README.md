@@ -20,7 +20,7 @@ A public research publication tracking autonomous software development. Its rese
 
 ### Scheduled-agent operations
 
-I operate a first-party estate of 24 scheduled tasks, 22 enabled at the latest audit, producing roughly 41 invocations per day. It spans research monitors, publishing support, job and event discovery, and personal operations; these are not all coding agents.
+As of an August 2026 audit, I operate a first-party estate of 24 scheduled tasks, 22 enabled, producing roughly 41 invocations per day. It spans research monitors, publishing support, job and event discovery, and personal operations; these are not all coding agents.
 
 The patterns are intentionally unglamorous:
 
