@@ -16,7 +16,7 @@ The implementation is active and private. The public site shows the thesis, arch
 
 ### [Dark Factory Dev](https://darkfactory.dev)
 
-A public research publication tracking autonomous software development. Its research and news-production pipeline is agent-run with human editorial control—the publication is increasingly produced by the kind of system it studies.
+An [Agency Intentional](https://agencyintentional.com) research publication documenting the evolution of autonomous software production and the practical work of building a dark software factory. I create and edit the publication; its research informs the agency's client work, while lessons from that work feed back into the corpus without exposing client-confidential details.
 
 ### Scheduled-agent operations
 
@@ -51,7 +51,7 @@ The other half is framework judgment. Generated Eloquent can hide an N+1 behind 
 
 - **Public:** this profile, the sites linked above, older repositories, and selected open-source contributions.
 - **Private:** the active ContextStack implementation and most client code.
-- **Running in production:** the scheduled-agent estate and the Dark Factory research/publishing pipeline.
+- **Running in production:** the scheduled-agent estate described above.
 - **Experimental:** higher-autonomy ContextStack workflows remain gated by published measurements; they are not presented as solved.
 
 ## Elsewhere
